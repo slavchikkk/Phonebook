@@ -1,6 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Phonebook", "Phonebook\Phonebook.csproj", "{3689EF93-4AE3-420B-BE4B-A59FBF036981}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneBookTest", "TestProject1\PhoneBookTest.csproj", "{AA0776B4-B7E0-4039-BDAD-57FB8735FFFF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -12,5 +17,15 @@ Global
 		{3689EF93-4AE3-420B-BE4B-A59FBF036981}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3689EF93-4AE3-420B-BE4B-A59FBF036981}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3689EF93-4AE3-420B-BE4B-A59FBF036981}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA0776B4-B7E0-4039-BDAD-57FB8735FFFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA0776B4-B7E0-4039-BDAD-57FB8735FFFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA0776B4-B7E0-4039-BDAD-57FB8735FFFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA0776B4-B7E0-4039-BDAD-57FB8735FFFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A44A0F9A-5384-408B-8FE9-188407504662}
 	EndGlobalSection
 EndGlobal
