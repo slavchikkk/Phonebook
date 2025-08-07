@@ -1,8 +1,8 @@
 using Phonebook;
 
-namespace TestProject1
+namespace PhonebookTest
 {
-  public class Tests
+  public class PhoneBookTest
   {
     [Test]
     public void Add_NewSubscriber_SubscriberSuccessfullyAdded()
